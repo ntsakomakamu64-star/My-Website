@@ -1,0 +1,2410 @@
+<!DOCTYPE html>
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>SA Parliament Insights - Parliamentary Transparency & Government Accountability</title>
+    <meta name="description" content="Stay informed with real-time South African parliamentary updates, verified proceedings, transparency reports, and government accountability insights.">
+    <meta name="keywords" content="South African parliament, parliamentary proceedings, government transparency, SAPS procurement, audit reports, committee work, public engagement">
+    <meta name="author" content="SA Parliament Insights">
+    
+    <!-- Open Graph Meta Tags -->
+    <meta property="og:title" content="SA Parliament Insights - Parliamentary Transparency & Government Accountability">
+    <meta property="og:description" content="Stay informed with real-time South African parliamentary updates, verified proceedings, and transparency reports.">
+    <meta property="og:type" content="website">
+    <meta property="og:url" content="https://www.saparliamentinsights.co.za">
+    
+    <!-- Structured Data for SEO -->
+    <script type="application/ld+json">
+    {
+      "@context": "https://schema.org",
+      "@type": "NewsArticle",
+      "headline": "SA Parliament Insights - Parliamentary Transparency & Government Accountability",
+      "description": "Stay informed with real-time South African parliamentary updates, verified proceedings, and transparency reports.",
+      "publisher": {
+        "@type": "Organization",
+        "name": "SA Parliament Insights",
+        "logo": {
+          "@type": "ImageObject",
+          "url": "https://www.saparliamentinsights.co.za/logo.png"
+        }
+      },
+      "mainEntityOfPage": {
+        "@type": "WebPage",
+        "@id": "https://www.saparliamentinsights.co.za"
+      }
+    }
+    </script>
+    
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <style>
+        /* Reset and Base Styles */
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+        }
+
+        :root {
+            --primary: #1a4b8c;
+            --secondary: #e63946;
+            --accent: #2a9d8f;
+            --light: #f1faee;
+            --dark: #1d3557;
+            --gray: #6c757d;
+            --light-gray: #e9ecef;
+        }
+
+        body {
+            background-color: #f8f9fa;
+            color: #333;
+            line-height: 1.6;
+        }
+
+        .container {
+            width: 100%;
+            max-width: 1200px;
+            margin: 0 auto;
+            padding: 0 20px;
+        }
+
+        /* Header Styles */
+        header {
+            background-color: white;
+            box-shadow: 0 2px 10px rgba(0, 0, 0, 0.1);
+            position: sticky;
+            top: 0;
+            z-index: 1000;
+        }
+
+        .top-bar {
+            background-color: var(--primary);
+            color: white;
+            padding: 8px 0;
+            font-size: 0.9rem;
+        }
+
+        .top-bar-content {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+        }
+
+        .top-bar-links a {
+            color: white;
+            margin-left: 15px;
+            text-decoration: none;
+        }
+
+        .main-header {
+            padding: 15px 0;
+        }
+
+        .header-content {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+        }
+
+        .logo {
+            display: flex;
+            align-items: center;
+        }
+
+        .logo h1 {
+            font-size: 1.8rem;
+            color: var(--primary);
+            margin-left: 10px;
+        }
+
+        .logo-icon {
+            font-size: 2rem;
+            color: var(--primary);
+        }
+
+        nav ul {
+            display: flex;
+            list-style: none;
+        }
+
+        nav ul li {
+            margin-left: 25px;
+        }
+
+        nav ul li a {
+            text-decoration: none;
+            color: var(--dark);
+            font-weight: 500;
+            transition: color 0.3s;
+            cursor: pointer;
+        }
+
+        nav ul li a:hover, nav ul li a.active {
+            color: var(--primary);
+        }
+
+        .search-box {
+            display: flex;
+            align-items: center;
+            background-color: var(--light-gray);
+            border-radius: 4px;
+            padding: 8px 15px;
+            width: 300px;
+        }
+
+        .search-box input {
+            border: none;
+            background: transparent;
+            width: 100%;
+            padding: 5px;
+            outline: none;
+        }
+
+        .search-box i {
+            color: var(--gray);
+        }
+
+        /* Page Sections */
+        .page-section {
+            display: none;
+            padding: 60px 0;
+        }
+
+        .page-section.active {
+            display: block;
+        }
+
+        /* Hero Section */
+        .hero {
+            background: linear-gradient(rgba(26, 75, 140, 0.9), rgba(26, 75, 140, 0.8)), url('https://images.unsplash.com/photo-1589829545856-d10d557cf95f?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=1170&q=80');
+            background-size: cover;
+            background-position: center;
+            color: white;
+            padding: 80px 0;
+            text-align: center;
+        }
+
+        .hero h2 {
+            font-size: 2.5rem;
+            margin-bottom: 20px;
+        }
+
+        .hero p {
+            font-size: 1.2rem;
+            max-width: 700px;
+            margin: 0 auto 30px;
+        }
+
+        .hero-buttons {
+            display: flex;
+            justify-content: center;
+            gap: 15px;
+            margin-top: 30px;
+        }
+
+        .btn {
+            padding: 12px 25px;
+            border-radius: 4px;
+            text-decoration: none;
+            font-weight: 600;
+            transition: all 0.3s;
+            display: inline-block;
+            cursor: pointer;
+        }
+
+        .btn-primary {
+            background-color: var(--secondary);
+            color: white;
+        }
+
+        .btn-primary:hover {
+            background-color: #c1121f;
+        }
+
+        .btn-outline {
+            border: 2px solid white;
+            color: white;
+        }
+
+        .btn-outline:hover {
+            background-color: white;
+            color: var(--primary);
+        }
+
+        /* Quick Links */
+        .quick-links {
+            padding: 40px 0;
+            background-color: white;
+        }
+
+        .quick-links-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+            gap: 20px;
+        }
+
+        .quick-link-card {
+            background-color: var(--light);
+            padding: 25px;
+            border-radius: 8px;
+            text-align: center;
+            transition: transform 0.3s, box-shadow 0.3s;
+            cursor: pointer;
+        }
+
+        .quick-link-card:hover {
+            transform: translateY(-5px);
+            box-shadow: 0 10px 20px rgba(0, 0, 0, 0.1);
+        }
+
+        .quick-link-card i {
+            font-size: 2.5rem;
+            color: var(--primary);
+            margin-bottom: 15px;
+        }
+
+        .quick-link-card h3 {
+            margin-bottom: 10px;
+            color: var(--dark);
+        }
+
+        /* Breaking News */
+        .breaking-news {
+            background-color: var(--secondary);
+            color: white;
+            padding: 15px 0;
+            margin: 30px 0;
+        }
+
+        .breaking-news-content {
+            display: flex;
+            align-items: center;
+        }
+
+        .breaking-tag {
+            background-color: white;
+            color: var(--secondary);
+            padding: 5px 10px;
+            border-radius: 4px;
+            font-weight: bold;
+            margin-right: 15px;
+        }
+
+        /* Main Content */
+        .main-content {
+            padding: 40px 0;
+        }
+
+        .section-title {
+            font-size: 1.8rem;
+            color: var(--dark);
+            margin-bottom: 30px;
+            padding-bottom: 10px;
+            border-bottom: 2px solid var(--light-gray);
+        }
+
+        .content-grid {
+            display: grid;
+            grid-template-columns: 2fr 1fr;
+            gap: 30px;
+        }
+
+        .featured-article {
+            background-color: white;
+            border-radius: 8px;
+            overflow: hidden;
+            box-shadow: 0 5px 15px rgba(0, 0, 0, 0.05);
+            margin-bottom: 30px;
+        }
+
+        .article-image {
+            height: 300px;
+            background: url('https://images.unsplash.com/photo-1589829545856-d10d557cf95f?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=1170&q=80');
+            background-size: cover;
+            background-position: center;
+        }
+
+        .article-content {
+            padding: 25px;
+        }
+
+        .article-meta {
+            display: flex;
+            justify-content: space-between;
+            margin-bottom: 15px;
+            color: var(--gray);
+            font-size: 0.9rem;
+        }
+
+        .article-tag {
+            background-color: var(--light-gray);
+            padding: 3px 10px;
+            border-radius: 20px;
+            font-size: 0.8rem;
+        }
+
+        .article-content h3 {
+            font-size: 1.5rem;
+            margin-bottom: 15px;
+            color: var(--dark);
+        }
+
+        .article-content p {
+            margin-bottom: 20px;
+            color: var(--gray);
+        }
+
+        .read-more {
+            color: var(--primary);
+            text-decoration: none;
+            font-weight: 600;
+            display: inline-flex;
+            align-items: center;
+            cursor: pointer;
+        }
+
+        .read-more i {
+            margin-left: 5px;
+            transition: transform 0.3s;
+        }
+
+        .read-more:hover i {
+            transform: translateX(5px);
+        }
+
+        .sidebar {
+            background-color: white;
+            border-radius: 8px;
+            padding: 25px;
+            box-shadow: 0 5px 15px rgba(0, 0, 0, 0.05);
+        }
+
+        .sidebar-section {
+            margin-bottom: 30px;
+        }
+
+        .sidebar-section h3 {
+            font-size: 1.2rem;
+            margin-bottom: 15px;
+            color: var(--dark);
+            padding-bottom: 10px;
+            border-bottom: 1px solid var(--light-gray);
+        }
+
+        .sidebar-list {
+            list-style: none;
+        }
+
+        .sidebar-list li {
+            padding: 10px 0;
+            border-bottom: 1px solid var(--light-gray);
+        }
+
+        .sidebar-list li:last-child {
+            border-bottom: none;
+        }
+
+        .sidebar-list a {
+            text-decoration: none;
+            color: var(--dark);
+            transition: color 0.3s;
+            display: flex;
+            justify-content: space-between;
+            cursor: pointer;
+        }
+
+        .sidebar-list a:hover {
+            color: var(--primary);
+        }
+
+        .sidebar-list .date {
+            color: var(--gray);
+            font-size: 0.8rem;
+        }
+
+        /* Trending Topics */
+        .trending-topics {
+            padding: 40px 0;
+            background-color: white;
+        }
+
+        .topics-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+            gap: 20px;
+        }
+
+        .topic-card {
+            background-color: var(--light);
+            padding: 25px;
+            border-radius: 8px;
+            transition: transform 0.3s, box-shadow 0.3s;
+        }
+
+        .topic-card:hover {
+            transform: translateY(-5px);
+            box-shadow: 0 10px 20px rgba(0, 0, 0, 0.1);
+        }
+
+        .topic-card h3 {
+            margin-bottom: 15px;
+            color: var(--dark);
+        }
+
+        .topic-card p {
+            color: var(--gray);
+            margin-bottom: 15px;
+        }
+
+        .topic-stats {
+            display: flex;
+            justify-content: space-between;
+            color: var(--primary);
+            font-weight: 600;
+        }
+
+        /* Newsletter */
+        .newsletter {
+            background: linear-gradient(rgba(26, 75, 140, 0.9), rgba(26, 75, 140, 0.9)), url('https://images.unsplash.com/photo-1551135049-8a33b42738b4?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=1170&q=80');
+            background-size: cover;
+            background-position: center;
+            color: white;
+            padding: 80px 0;
+            text-align: center;
+        }
+
+        .newsletter h2 {
+            font-size: 2rem;
+            margin-bottom: 20px;
+        }
+
+        .newsletter p {
+            max-width: 600px;
+            margin: 0 auto 30px;
+        }
+
+        .newsletter-form {
+            display: flex;
+            max-width: 500px;
+            margin: 0 auto;
+        }
+
+        .newsletter-form input {
+            flex: 1;
+            padding: 15px;
+            border: none;
+            border-radius: 4px 0 0 4px;
+            outline: none;
+        }
+
+        .newsletter-form button {
+            background-color: var(--secondary);
+            color: white;
+            border: none;
+            padding: 0 25px;
+            border-radius: 0 4px 4px 0;
+            cursor: pointer;
+            font-weight: 600;
+            transition: background-color 0.3s;
+        }
+
+        .newsletter-form button:hover {
+            background-color: #c1121f;
+        }
+
+        .stats {
+            display: flex;
+            justify-content: center;
+            gap: 40px;
+            margin-top: 50px;
+        }
+
+        .stat-item {
+            text-align: center;
+        }
+
+        .stat-number {
+            font-size: 2.5rem;
+            font-weight: 700;
+            margin-bottom: 5px;
+        }
+
+        .stat-label {
+            font-size: 0.9rem;
+            opacity: 0.9;
+        }
+
+        /* Opportunities Section */
+        .opportunities {
+            padding: 60px 0;
+            background-color: white;
+        }
+
+        .opportunities-tabs {
+            display: flex;
+            margin-bottom: 30px;
+            border-bottom: 1px solid var(--light-gray);
+        }
+
+        .tab {
+            padding: 12px 25px;
+            cursor: pointer;
+            font-weight: 600;
+            color: var(--gray);
+            transition: all 0.3s;
+            border-bottom: 3px solid transparent;
+        }
+
+        .tab.active {
+            color: var(--primary);
+            border-bottom: 3px solid var(--primary);
+        }
+
+        .opportunities-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fill, minmax(300px, 1fr));
+            gap: 25px;
+        }
+
+        .opportunity-card {
+            background-color: var(--light);
+            border-radius: 8px;
+            overflow: hidden;
+            box-shadow: 0 5px 15px rgba(0, 0, 0, 0.05);
+            transition: transform 0.3s;
+        }
+
+        .opportunity-card:hover {
+            transform: translateY(-5px);
+        }
+
+        .opportunity-header {
+            background-color: var(--primary);
+            color: white;
+            padding: 15px;
+        }
+
+        .opportunity-header h3 {
+            font-size: 1.2rem;
+            margin-bottom: 5px;
+        }
+
+        .opportunity-meta {
+            display: flex;
+            justify-content: space-between;
+            font-size: 0.9rem;
+            opacity: 0.9;
+        }
+
+        .opportunity-body {
+            padding: 20px;
+        }
+
+        .opportunity-body p {
+            margin-bottom: 15px;
+            color: var(--gray);
+        }
+
+        .opportunity-tags {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 8px;
+            margin-bottom: 15px;
+        }
+
+        .opportunity-tag {
+            background-color: var(--light-gray);
+            padding: 5px 10px;
+            border-radius: 20px;
+            font-size: 0.8rem;
+            color: var(--dark);
+        }
+
+        .opportunity-actions {
+            display: flex;
+            justify-content: space-between;
+        }
+
+        .btn-small {
+            padding: 8px 15px;
+            font-size: 0.9rem;
+        }
+
+        /* Case Updates Section */
+        .case-updates {
+            padding: 60px 0;
+            background-color: var(--light);
+        }
+
+        .case-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fill, minmax(350px, 1fr));
+            gap: 25px;
+        }
+
+        .case-card {
+            background-color: white;
+            border-radius: 8px;
+            overflow: hidden;
+            box-shadow: 0 5px 15px rgba(0, 0, 0, 0.05);
+        }
+
+        .case-header {
+            background-color: var(--dark);
+            color: white;
+            padding: 15px;
+        }
+
+        .case-header h3 {
+            font-size: 1.3rem;
+            margin-bottom: 5px;
+        }
+
+        .case-body {
+            padding: 20px;
+        }
+
+        .case-body p {
+            margin-bottom: 15px;
+            color: var(--gray);
+        }
+
+        .case-status {
+            display: inline-block;
+            padding: 5px 10px;
+            border-radius: 20px;
+            font-size: 0.8rem;
+            font-weight: 600;
+            margin-bottom: 10px;
+        }
+
+        .status-ongoing {
+            background-color: #fff3cd;
+            color: #856404;
+        }
+
+        .status-completed {
+            background-color: #d1ecf1;
+            color: #0c5460;
+        }
+
+        .status-investigation {
+            background-color: #f8d7da;
+            color: #721c24;
+        }
+
+        /* Learnership Notification */
+        .learnship-notification {
+            background-color: var(--light);
+            padding: 40px 0;
+            margin: 40px 0;
+            text-align: center;
+        }
+
+        .notification-box {
+            background-color: white;
+            border-radius: 8px;
+            padding: 30px;
+            box-shadow: 0 5px 15px rgba(0, 0, 0, 0.05);
+            max-width: 600px;
+            margin: 0 auto;
+        }
+
+        .notification-box h3 {
+            color: var(--primary);
+            margin-bottom: 15px;
+        }
+
+        .notification-box p {
+            margin-bottom: 20px;
+            color: var(--gray);
+        }
+
+        .notification-form {
+            display: flex;
+            flex-direction: column;
+            gap: 15px;
+            max-width: 400px;
+            margin: 0 auto;
+        }
+
+        .notification-form input {
+            padding: 12px 15px;
+            border: 1px solid var(--light-gray);
+            border-radius: 4px;
+            outline: none;
+        }
+
+        .notification-form button {
+            background-color: var(--accent);
+            color: white;
+            border: none;
+            padding: 12px;
+            border-radius: 4px;
+            cursor: pointer;
+            font-weight: 600;
+            transition: background-color 0.3s;
+        }
+
+        .notification-form button:hover {
+            background-color: #21867a;
+        }
+
+        .age-restriction {
+            font-size: 0.9rem;
+            color: var(--secondary);
+            margin-top: 10px;
+            font-weight: 600;
+        }
+
+        /* Legal Pages Styling */
+        .legal-pages {
+            background-color: white;
+            padding: 60px 0;
+            line-height: 1.8;
+        }
+
+        .legal-content {
+            max-width: 800px;
+            margin: 0 auto;
+        }
+
+        .legal-content h1 {
+            color: var(--primary);
+            margin-bottom: 30px;
+            border-bottom: 2px solid var(--light-gray);
+            padding-bottom: 15px;
+        }
+
+        .legal-content h2 {
+            color: var(--dark);
+            margin: 30px 0 15px;
+        }
+
+        .legal-content p {
+            margin-bottom: 15px;
+            color: var(--gray);
+        }
+
+        .legal-content ul {
+            margin-bottom: 20px;
+            padding-left: 20px;
+        }
+
+        .legal-content li {
+            margin-bottom: 10px;
+            color: var(--gray);
+        }
+
+        /* Footer */
+        footer {
+            background-color: var(--dark);
+            color: white;
+            padding: 60px 0 20px;
+        }
+
+        .footer-content {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+            gap: 40px;
+            margin-bottom: 40px;
+        }
+
+        .footer-section h3 {
+            font-size: 1.2rem;
+            margin-bottom: 20px;
+            color: var(--light);
+        }
+
+        .footer-links {
+            list-style: none;
+        }
+
+        .footer-links li {
+            margin-bottom: 10px;
+        }
+
+        .footer-links a {
+            color: #adb5bd;
+            text-decoration: none;
+            transition: color 0.3s;
+            cursor: pointer;
+        }
+
+        .footer-links a:hover {
+            color: white;
+        }
+
+        .social-links {
+            display: flex;
+            gap: 15px;
+            margin-top: 20px;
+        }
+
+        .social-links a {
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            width: 36px;
+            height: 36px;
+            background-color: rgba(255, 255, 255, 0.1);
+            border-radius: 50%;
+            color: white;
+            transition: background-color 0.3s;
+        }
+
+        .social-links a:hover {
+            background-color: var(--primary);
+        }
+
+        .footer-bottom {
+            text-align: center;
+            padding-top: 20px;
+            border-top: 1px solid rgba(255, 255, 255, 0.1);
+            color: #adb5bd;
+            font-size: 0.9rem;
+        }
+
+        /* Cookie Consent Banner */
+        .cookie-consent {
+            position: fixed;
+            bottom: 0;
+            left: 0;
+            right: 0;
+            background-color: var(--dark);
+            color: white;
+            padding: 15px 20px;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            z-index: 1001;
+        }
+
+        .cookie-consent p {
+            margin: 0;
+            flex: 1;
+            padding-right: 20px;
+        }
+
+        .cookie-consent button {
+            background-color: var(--secondary);
+            color: white;
+            border: none;
+            padding: 8px 15px;
+            border-radius: 4px;
+            cursor: pointer;
+            font-weight: 600;
+        }
+
+        /* Admin Panel Styles */
+        .admin-panel {
+            position: fixed;
+            top: 20px;
+            right: 20px;
+            background: var(--primary);
+            color: white;
+            padding: 10px 15px;
+            border-radius: 5px;
+            z-index: 1002;
+            cursor: pointer;
+            display: none;
+        }
+
+        .admin-panel.show {
+            display: block;
+        }
+
+        .notification-list {
+            background: white;
+            border-radius: 8px;
+            padding: 20px;
+            margin-top: 20px;
+            box-shadow: 0 5px 15px rgba(0,0,0,0.1);
+            max-height: 400px;
+            overflow-y: auto;
+        }
+
+        .notification-item {
+            padding: 15px;
+            border-bottom: 1px solid var(--light-gray);
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+        }
+
+        .notification-item:last-child {
+            border-bottom: none;
+        }
+
+        .notification-info h4 {
+            margin-bottom: 5px;
+            color: var(--dark);
+        }
+
+        .notification-info p {
+            color: var(--gray);
+            font-size: 0.9rem;
+        }
+
+        .notification-time {
+            color: var(--gray);
+            font-size: 0.8rem;
+        }
+
+        /* Responsive Styles */
+        @media (max-width: 992px) {
+            .content-grid {
+                grid-template-columns: 1fr;
+            }
+            
+            .header-content {
+                flex-direction: column;
+                align-items: flex-start;
+            }
+            
+            nav ul {
+                margin-top: 15px;
+                flex-wrap: wrap;
+            }
+            
+            nav ul li {
+                margin: 5px 15px 5px 0;
+            }
+            
+            .search-box {
+                width: 100%;
+                margin-top: 15px;
+            }
+        }
+
+        @media (max-width: 768px) {
+            .hero h2 {
+                font-size: 2rem;
+            }
+            
+            .newsletter-form, .notification-form {
+                flex-direction: column;
+            }
+            
+            .newsletter-form input, .notification-form input {
+                border-radius: 4px;
+                margin-bottom: 10px;
+            }
+            
+            .newsletter-form button, .notification-form button {
+                border-radius: 4px;
+                padding: 15px;
+            }
+            
+            .stats {
+                flex-direction: column;
+                gap: 20px;
+            }
+
+            .cookie-consent {
+                flex-direction: column;
+                text-align: center;
+            }
+            
+            .cookie-consent p {
+                padding-right: 0;
+                margin-bottom: 10px;
+            }
+        }
+    </style>
+</head>
+<body>
+    <!-- Cookie Consent Banner -->
+    <div class="cookie-consent" id="cookieConsent">
+        <p>We use cookies to enhance your experience. By continuing to visit this site you agree to our use of cookies.</p>
+        <button id="acceptCookies">Accept</button>
+    </div>
+
+    <!-- Admin Panel -->
+    <div class="admin-panel" id="adminPanel">
+        <i class="fas fa-cog"></i> Admin Panel
+    </div>
+
+    <!-- Header -->
+    <header>
+        <div class="top-bar">
+            <div class="container top-bar-content">
+                <div>Democracy Through Transparency</div>
+                <div class="top-bar-links">
+                    <a href="#" onclick="showPage('privacy')">Privacy Policy</a>
+                    <a href="#" onclick="showPage('terms')">Terms & Conditions</a>
+                </div>
+            </div>
+        </div>
+        <div class="main-header">
+            <div class="container header-content">
+                <div class="logo">
+                    <i class="fas fa-landmark logo-icon"></i>
+                    <h1>SA Parliament Insights</h1>
+                </div>
+                <nav>
+                    <ul>
+                        <li><a href="#" class="active" onclick="showPage('home')">Home</a></li>
+                        <li><a href="#" onclick="showPage('sessions')">Sessions</a></li>
+                        <li><a href="#" onclick="showPage('transparency')">Transparency</a></li>
+                        <li><a href="#" onclick="showPage('engagement')">Engagement</a></li>
+                        <li><a href="#" onclick="showPage('archive')">Archive</a></li>
+                        <li><a href="#" onclick="showPage('about')">About</a></li>
+                    </ul>
+                </nav>
+                <div class="search-box">
+                    <i class="fas fa-search"></i>
+                    <input type="text" placeholder="Search parliamentary proceedings, officials, or documents">
+                </div>
+            </div>
+        </div>
+    </header>
+
+    <!-- Home Page -->
+    <section id="home" class="page-section active">
+        <!-- Hero Section -->
+        <section class="hero">
+            <div class="container">
+                <h2>Democracy Through Transparency</h2>
+                <p>Stay informed with real-time parliamentary updates, verified proceedings, and comprehensive transparency reports. Your trusted bridge between government and citizens.</p>
+                <div class="hero-buttons">
+                    <a href="#" class="btn btn-primary" onclick="showPage('sessions')">View Live Sessions</a>
+                    <a href="#" class="btn btn-outline" onclick="showPage('archive')">Access Documents</a>
+                </div>
+            </div>
+        </section>
+
+        <!-- Quick Links -->
+        <section class="quick-links">
+            <div class="container">
+                <div class="quick-links-grid">
+                    <div class="quick-link-card" onclick="showPage('sessions')">
+                        <i class="fas fa-search"></i>
+                        <h3>Search Proceedings</h3>
+                        <p>Access parliamentary records and documents</p>
+                    </div>
+                    <div class="quick-link-card">
+                        <i class="fas fa-balance-scale"></i>
+                        <h3>Trading Issues</h3>
+                        <p>Review trade-related parliamentary matters</p>
+                    </div>
+                    <div class="quick-link-card" onclick="showPage('transparency')">
+                        <i class="fas fa-shield-alt"></i>
+                        <h3>SAPS Updates</h3>
+                        <p>Latest police service developments</p>
+                    </div>
+                    <div class="quick-link-card">
+                        <i class="fas fa-chart-bar"></i>
+                        <h3>Audit Reports</h3>
+                        <p>Financial oversight and accountability</p>
+                    </div>
+                    <div class="quick-link-card" onclick="showPage('engagement')">
+                        <i class="fas fa-users"></i>
+                        <h3>Committee Work</h3>
+                        <p>Follow parliamentary committee activities</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Breaking News -->
+        <section class="breaking-news">
+            <div class="container breaking-news-content">
+                <div class="breaking-tag">BREAKING</div>
+                <div>Brown Mukotsi's Arrest: Former MP Detained on Corruption Charges - Full Details Released</div>
+                <a href="#" class="read-more" style="color: white; margin-left: 15px;">Read More <i class="fas fa-arrow-right"></i></a>
+            </div>
+        </section>
+
+        <!-- Main Content -->
+        <section class="main-content">
+            <div class="container">
+                <h2 class="section-title">Featured Parliamentary Coverage</h2>
+                <div class="content-grid">
+                    <div class="main-articles">
+                        <div class="featured-article">
+                            <div class="article-image"></div>
+                            <div class="article-content">
+                                <div class="article-meta">
+                                    <div class="article-tag">URGENT</div>
+                                    <div>Special Investigation Unit • 15 November 2025 • 12 hours ago</div>
+                                </div>
+                                <h3>Former MP Brown Mukotsi Arrested in Midnight Raid on Corruption Charges</h3>
+                                <p>In a dramatic overnight operation, former Member of Parliament Brown Mukotsi was arrested by the Hawks on multiple charges including corruption, money laundering, and tender fraud. The arrest follows a year-long investigation into Mukotsi's alleged involvement in a R47 million tender scandal during his tenure as chair of the Public Works Portfolio Committee.</p>
+                                <p>The Special Investigating Unit (SIU) confirmed that Mukotsi was taken into custody at his Johannesburg residence at approximately 2:30 AM. Simultaneous raids were conducted at three additional properties linked to the investigation, with several electronic devices and financial documents seized as evidence.</p>
+                                <a href="#" class="read-more">Read Full Report <i class="fas fa-arrow-right"></i></a>
+                            </div>
+                        </div>
+
+                        <div class="featured-article">
+                            <div class="article-content">
+                                <div class="article-meta">
+                                    <div class="article-tag">AUDIT FINDINGS</div>
+                                    <div>2 hours ago</div>
+                                </div>
+                                <h3>Auditor-General Reports R15B in Irregular Expenditure</h3>
+                                <p>Latest audit findings reveal concerning trends across multiple departments, with significant irregularities in procurement and contract management. The report highlights weaknesses in financial controls and calls for immediate corrective actions.</p>
+                                <a href="#" class="read-more">Read Full Report <i class="fas fa-arrow-right"></i></a>
+                            </div>
+                        </div>
+
+                        <div class="featured-article">
+                            <div class="article-content">
+                                <div class="article-meta">
+                                    <div class="article-tag">CIVIL SOCIETY</div>
+                                    <div>4 hours ago</div>
+                                </div>
+                                <h3>Civil Society Responds to Brown Mukotsi Arrest</h3>
+                                <p>Anti-corruption organizations have welcomed the arrest of former MP Brown Mukotsi, calling it a "significant step" in the fight against corruption. The Organisation Undoing Tax Abuse (OUTA) has released a statement praising the Hawks for their thorough investigation.</p>
+                                <a href="#" class="read-more">View Responses <i class="fas fa-arrow-right"></i></a>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="sidebar">
+                        <div class="sidebar-section">
+                            <h3>New Parliamentary Documents</h3>
+                            <ul class="sidebar-list">
+                                <li>
+                                    <a href="#">
+                                        <span>Brown Mukotsi Arrest Warrant</span>
+                                        <span class="date">6 hours ago</span>
+                                    </a>
+                                </li>
+                                <li>
+                                    <a href="#">
+                                        <span>SIU Investigation Report</span>
+                                        <span class="date">1 day ago</span>
+                                    </a>
+                                </li>
+                                <li>
+                                    <a href="#">
+                                        <span>Auditor-General Presentation</span>
+                                        <span class="date">2 days ago</span>
+                                    </a>
+                                </li>
+                                <li>
+                                    <a href="#">
+                                        <span>Public Submissions Archive</span>
+                                        <span class="date">3 days ago</span>
+                                    </a>
+                                </li>
+                            </ul>
+                        </div>
+
+                        <div class="sidebar-section">
+                            <h3>Live Sessions</h3>
+                            <ul class="sidebar-list">
+                                <li>
+                                    <a href="#" onclick="showPage('sessions')">
+                                        <span>Portfolio Committee on Police</span>
+                                        <span class="date">LIVE</span>
+                                    </a>
+                                </li>
+                                <li>
+                                    <a href="#" onclick="showPage('sessions')">
+                                        <span>Standing Committee on Finance</span>
+                                        <span class="date">10:00 AM</span>
+                                    </a>
+                                </li>
+                                <li>
+                                    <a href="#" onclick="showPage('sessions')">
+                                        <span>Joint Committee on Ethics</span>
+                                        <span class="date">11:30 AM</span>
+                                    </a>
+                                </li>
+                            </ul>
+                        </div>
+
+                        <div class="sidebar-section">
+                            <h3>Upcoming Events</h3>
+                            <ul class="sidebar-list">
+                                <li>
+                                    <a href="#" onclick="showPage('engagement')">
+                                        <span>Public Hearing: Police Oversight</span>
+                                        <span class="date">Nov 5</span>
+                                    </a>
+                                </li>
+                                <li>
+                                    <a href="#" onclick="showPage('sessions')">
+                                        <span>Budget Review Session</span>
+                                        <span class="date">Nov 8</span>
+                                    </a>
+                                </li>
+                                <li>
+                                    <a href="#" onclick="showPage('engagement')">
+                                        <span>Transparency Forum</span>
+                                        <span class="date">Nov 12</span>
+                                    </a>
+                                </li>
+                            </ul>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Case Updates Section -->
+        <section class="case-updates">
+            <div class="container">
+                <h2 class="section-title">Recent Case Updates</h2>
+                <div class="case-grid">
+                    <div class="case-card">
+                        <div class="case-header">
+                            <h3>Brown Mukotsi Corruption Case</h3>
+                        </div>
+                        <div class="case-body">
+                            <span class="case-status status-ongoing">New Arrest</span>
+                            <p>Former MP Brown Mukotsi was arrested in a midnight raid on charges of corruption, money laundering, and tender fraud. The case involves allegations of improperly influencing the awarding of contracts worth R47 million to companies connected to his associates during his tenure as chair of the Public Works Portfolio Committee.</p>
+                            <p>The Hawks conducted simultaneous raids at multiple properties, seizing electronic devices and financial documents. Mukotsi is expected to appear in the Johannesburg Specialised Commercial Crimes Court later today. The investigation has been ongoing since early 2024, with several witnesses already providing testimony.</p>
+                            <a href="#" class="read-more">View Case Documents <i class="fas fa-arrow-right"></i></a>
+                        </div>
+                    </div>
+
+                    <div class="case-card">
+                        <div class="case-header">
+                            <h3>Morgan Hangwani Mahumela Case</h3>
+                        </div>
+                        <div class="case-body">
+                            <span class="case-status status-ongoing">Ongoing Investigation</span>
+                            <p>The case involves allegations of tender irregularities in the Department of Public Works. Mr. Mahumela is accused of improperly influencing the awarding of contracts worth R47 million to companies connected to his associates.</p>
+                            <p>The Special Investigating Unit (SIU) has been investigating the matter since 2023, with several witnesses already providing testimony. The parliamentary committee has scheduled follow-up hearings for November 2025.</p>
+                            <a href="#" class="read-more">View Case Documents <i class="fas fa-arrow-right"></i></a>
+                        </div>
+                    </div>
+
+                    <div class="case-card">
+                        <div class="case-header">
+                            <h3>Cat Matlala Investigation</h3>
+                        </div>
+                        <div class="case-body">
+                            <span class="case-status status-completed">Completed</span>
+                            <p>The investigation into Ms. Cat Matlala, former director of the National Housing Agency, has concluded with findings of misconduct related to the misappropriation of housing funds intended for low-income communities.</p>
+                            <p>The parliamentary ad-hoc committee found evidence of R12.8 million in irregular expenditures. Recommendations have been forwarded to the National Prosecuting Authority for potential criminal charges. The final report was adopted by Parliament in August 2025.</p>
+                            <a href="#" class="read-more">Read Final Report <i class="fas fa-arrow-right"></i></a>
+                        </div>
+                    </div>
+
+                    <div class="case-card">
+                        <div class="case-header">
+                            <h3>Bushiri & Minister Connection</h3>
+                        </div>
+                        <div class="case-body">
+                            <span class="case-status status-investigation">Under Investigation</span>
+                            <p>Controversial pastor Shepherd Bushiri is under investigation for alleged financial crimes and his connections with several government ministers. The case involves potential influence peddling and improper access to government contracts.</p>
+                            <p>The parliamentary ethics committee is examining communications and financial transactions between Bushiri's organizations and ministerial offices. Preliminary findings suggest possible breaches of the Executive Ethics Code.</p>
+                            <a href="#" class="read-more">View Investigation Details <i class="fas fa-arrow-right"></i></a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Learnership Notification Section -->
+        <section class="learnship-notification">
+            <div class="container">
+                <div class="notification-box">
+                    <h3>Get Notified About New Learnership Opportunities</h3>
+                    <p>Subscribe to receive email alerts when new learnership programs are announced. Don't miss out on these valuable opportunities!</p>
+                    <form class="notification-form" id="notificationForm">
+                        <input type="text" placeholder="Your Full Name" required id="userName">
+                        <input type="email" placeholder="Your Email Address" required id="userEmail">
+                        <button type="submit">Notify Me About Learnerships</button>
+                    </form>
+                    <p class="age-restriction">* Note: Most learnerships have an age restriction of 35 years. Both able and disabled applicants are welcome to apply.</p>
+                </div>
+            </div>
+        </section>
+
+        <!-- Trending Topics -->
+        <section class="trending-topics">
+            <div class="container">
+                <h2 class="section-title">Trending Parliamentary Topics</h2>
+                <div class="topics-grid">
+                    <div class="topic-card">
+                        <h3>Brown Mukotsi Arrest</h3>
+                        <p>Latest developments in the corruption case against former MP Brown Mukotsi</p>
+                        <div class="topic-stats">
+                            <span>87 Updates Today</span>
+                        </div>
+                    </div>
+                    <div class="topic-card">
+                        <h3>SAPS Procurement</h3>
+                        <p>Latest developments in police procurement oversight and irregularities</p>
+                        <div class="topic-stats">
+                            <span>47 Updates Today</span>
+                        </div>
+                    </div>
+                    <div class="topic-card">
+                        <h3>Audit Reports</h3>
+                        <p>Auditor-General findings and departmental responses</p>
+                        <div class="topic-stats">
+                            <span>23 New Reports</span>
+                        </div>
+                    </div>
+                    <div class="topic-card">
+                        <h3>Public Engagement</h3>
+                        <p>Citizen participation and civil society responses</p>
+                        <div class="topic-stats">
+                            <span>156 Comments</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Opportunities Section -->
+        <section class="opportunities">
+            <div class="container">
+                <h2 class="section-title">Opportunities</h2>
+                <div class="opportunities-tabs">
+                    <div class="tab active" data-tab="jobs">Jobs</div>
+                    <div class="tab" data-tab="learnships">Learnerships</div>
+                    <div class="tab" data-tab="internships">Internships</div>
+                </div>
+
+                <div class="opportunities-content">
+                    <div class="tab-content active" id="jobs">
+                        <div class="opportunities-grid">
+                            <div class="opportunity-card">
+                                <div class="opportunity-header">
+                                    <h3>Parliamentary Researcher</h3>
+                                    <div class="opportunity-meta">
+                                        <span>Cape Town</span>
+                                        <span>Closing: 15 Nov 2025</span>
+                                    </div>
+                                </div>
+                                <div class="opportunity-body">
+                                    <p>Conduct research on parliamentary proceedings, policy analysis, and preparation of briefing materials for committee members.</p>
+                                    <div class="opportunity-tags">
+                                        <span class="opportunity-tag">Research</span>
+                                        <span class="opportunity-tag">Policy Analysis</span>
+                                        <span class="opportunity-tag">Full-time</span>
+                                    </div>
+                                    <div class="opportunity-actions">
+                                        <a href="#" class="btn btn-primary btn-small">Apply Now</a>
+                                        <a href="#" class="read-more">Details</a>
+                                    </div>
+                                </div>
+                            </div>
+
+                            <div class="opportunity-card">
+                                <div class="opportunity-header">
+                                    <h3>Transparency Officer</h3>
+                                    <div class="opportunity-meta">
+                                        <span>Pretoria</span>
+                                        <span>Closing: 20 Nov 2025</span>
+                                    </div>
+                                </div>
+                                <div class="opportunity-body">
+                                    <p>Manage public information requests, coordinate document releases, and ensure compliance with transparency regulations.</p>
+                                    <div class="opportunity-tags">
+                                        <span class="opportunity-tag">Information Management</span>
+                                        <span class="opportunity-tag">Compliance</span>
+                                        <span class="opportunity-tag">Full-time</span>
+                                    </div>
+                                    <div class="opportunity-actions">
+                                        <a href="#" class="btn btn-primary btn-small">Apply Now</a>
+                                        <a href="#" class="read-more">Details</a>
+                                    </div>
+                                </div>
+                            </div>
+
+                            <div class="opportunity-card">
+                                <div class="opportunity-header">
+                                    <h3>Committee Secretary</h3>
+                                    <div class="opportunity-meta">
+                                        <span>Cape Town</span>
+                                        <span>Closing: 10 Nov 2025</span>
+                                    </div>
+                                </div>
+                                <div class="opportunity-body">
+                                    <p>Provide administrative support to parliamentary committees, manage meeting logistics, and maintain official records.</p>
+                                    <div class="opportunity-tags">
+                                        <span class="opportunity-tag">Administration</span>
+                                        <span class="opportunity-tag">Meeting Management</span>
+                                        <span class="opportunity-tag">Contract</span>
+                                    </div>
+                                    <div class="opportunity-actions">
+                                        <a href="#" class="btn btn-primary btn-small">Apply Now</a>
+                                        <a href="#" class="read-more">Details</a>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="tab-content" id="learnships">
+                        <div class="opportunities-grid">
+                            <div class="opportunity-card">
+                                <div class="opportunity-header">
+                                    <h3>GCC Learnerships</h3>
+                                    <div class="opportunity-meta">
+                                        <span>Nationwide</span>
+                                        <span>Closing: 30 Nov 2025</span>
+                                    </div>
+                                </div>
+                                <div class="opportunity-body">
+                                    <p>GCC offers various learnership programs focusing on skills development and workplace experience in multiple sectors.</p>
+                                    <div class="opportunity-tags">
+                                        <span class="opportunity-tag">Skills Development</span>
+                                        <span class="opportunity-tag">Workplace Experience</span>
+                                        <span class="opportunity-tag">12-18 Months</span>
+                                    </div>
+                                    <div class="opportunity-actions">
+                                        <a href="https://www.gcc-sd.com/learner-application-for-a-learnership-form/" target="_blank" class="btn btn-primary btn-small">Apply Now</a>
+                                        <a href="https://www.gcc-sd.com/learner-application-for-a-learnership-form/" target="_blank" class="read-more">Details</a>
+                                    </div>
+                                </div>
+                            </div>
+
+                            <div class="opportunity-card">
+                                <div class="opportunity-header">
+                                    <h3>LearnX Learnerships</h3>
+                                    <div class="opportunity-meta">
+                                        <span>Gauteng</span>
+                                        <span>Closing: 25 Nov 2025</span>
+                                    </div>
+                                </div>
+                                <div class="opportunity-body">
+                                    <p>LearnX provides comprehensive learnership programs focusing on professional development and career advancement.</p>
+                                    <div class="opportunity-tags">
+                                        <span class="opportunity-tag">Professional Development</span>
+                                        <span class="opportunity-tag">Career Advancement</span>
+                                        <span class="opportunity-tag">12 Months</span>
+                                    </div>
+                                    <div class="opportunity-actions">
+                                        <a href="https://learnex.co.za/apply-for-learnership/" target="_blank" class="btn btn-primary btn-small">Apply Now</a>
+                                        <a href="https://learnex.co.za/apply-for-learnership/" target="_blank" class="read-more">Details</a>
+                                    </div>
+                                </div>
+                            </div>
+
+                            <div class="opportunity-card">
+                                <div class="opportunity-header">
+                                    <h3>SDC Learnerships</h3>
+                                    <div class="opportunity-meta">
+                                        <span>Western Cape</span>
+                                        <span>Closing: 15 Dec 2025</span>
+                                    </div>
+                                </div>
+                                <div class="opportunity-body">
+                                    <p>Skills Development Corporation offers specialized learnership programs in various industries with practical training.</p>
+                                    <div class="opportunity-tags">
+                                        <span class="opportunity-tag">Specialized Training</span>
+                                        <span class="opportunity-tag">Industry Focused</span>
+                                        <span class="opportunity-tag">12 Months</span>
+                                    </div>
+                                    <div class="opportunity-actions">
+                                        <a href="https://sdcorp.co.za/" target="_blank" class="btn btn-primary btn-small">Apply Now</a>
+                                        <a href="https://sdcorp.co.za/" target="_blank" class="read-more">Details</a>
+                                    </div>
+                                </div>
+                            </div>
+
+                            <div class="opportunity-card">
+                                <div class="opportunity-header">
+                                    <h3>SSD Training Learnerships</h3>
+                                    <div class="opportunity-meta">
+                                        <span>National</span>
+                                        <span>Closing: 10 Dec 2025</span>
+                                    </div>
+                                </div>
+                                <div class="opportunity-body">
+                                    <p>SSD Training offers learnership programs with a focus on practical skills and workplace readiness across various sectors.</p>
+                                    <div class="opportunity-tags">
+                                        <span class="opportunity-tag">Practical Skills</span>
+                                        <span class="opportunity-tag">Workplace Readiness</span>
+                                        <span class="opportunity-tag">18 Months</span>
+                                    </div>
+                                    <div class="opportunity-actions">
+                                        <a href="http://www.ssdtraining.co.za/" target="_blank" class="btn btn-primary btn-small">Apply Now</a>
+                                        <a href="http://www.ssdtraining.co.za/" target="_blank" class="read-more">Details</a>
+                                    </div>
+                                </div>
+                            </div>
+
+                            <div class="opportunity-card">
+                                <div class="opportunity-header">
+                                    <h3>Training Force Learnerships</h3>
+                                    <div class="opportunity-meta">
+                                        <span>KwaZulu-Natal</span>
+                                        <span>Closing: 20 Dec 2025</span>
+                                    </div>
+                                </div>
+                                <div class="opportunity-body">
+                                    <p>Training Force provides comprehensive learnership programs with a focus on skills development and employment opportunities.</p>
+                                    <div class="opportunity-tags">
+                                        <span class="opportunity-tag">Skills Development</span>
+                                        <span class="opportunity-tag">Employment Focus</span>
+                                        <span class="opportunity-tag">12 Months</span>
+                                    </div>
+                                    <div class="opportunity-actions">
+                                        <a href="https://trainingforce.co.za/" target="_blank" class="btn btn-primary btn-small">Apply Now</a>
+                                        <a href="https://trainingforce.co.za/" target="_blank" class="read-more">Details</a>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="tab-content" id="internships">
+                        <div class="opportunities-grid">
+                            <div class="opportunity-card">
+                                <div class="opportunity-header">
+                                    <h3>NetCampus Internships</h3>
+                                    <div class="opportunity-meta">
+                                        <span>Nationwide</span>
+                                        <span>Closing: 15 Dec 2025</span>
+                                    </div>
+                                </div>
+                                <div class="opportunity-body">
+                                    <p>NetCampus offers various internship opportunities focusing on professional development and practical work experience.</p>
+                                    <div class="opportunity-tags">
+                                        <span class="opportunity-tag">Professional Development</span>
+                                        <span class="opportunity-tag">Work Experience</span>
+                                        <span class="opportunity-tag">6-12 Months</span>
+                                    </div>
+                                    <div class="opportunity-actions">
+                                        <a href="https://netcampus.com/" target="_blank" class="btn btn-primary btn-small">Apply Now</a>
+                                        <a href="https://netcampus.com/" target="_blank" class="read-more">Details</a>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Newsletter -->
+        <section class="newsletter">
+            <div class="container">
+                <h2>Stay Informed with Parliamentary Updates</h2>
+                <p>Subscribe to our newsletter for daily summaries of parliamentary proceedings, committee reports, and transparency updates.</p>
+                <form class="newsletter-form" id="newsletterForm">
+                    <input type="email" placeholder="Enter your email address" required id="newsletterEmail">
+                    <button type="submit">Subscribe</button>
+                </form>
+                <div class="stats">
+                    <div class="stat-item">
+                        <div class="stat-number">2,847</div>
+                        <div class="stat-label">Documents Published</div>
+                    </div>
+                    <div class="stat-item">
+                        <div class="stat-number">156</div>
+                        <div class="stat-label">Live Sessions</div>
+                    </div>
+                    <div class="stat-item">
+                        <div class="stat-number">48</div>
+                        <div class="stat-label">Committee Reports</div>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </section>
+
+    <!-- Sessions Page -->
+    <section id="sessions" class="page-section">
+        <div class="container">
+            <h1 class="section-title">Live Parliamentary Sessions</h1>
+            <div class="content-grid">
+                <div class="main-articles">
+                    <div class="featured-article">
+                        <div class="article-content">
+                            <div class="article-meta">
+                                <div class="article-tag">LIVE NOW</div>
+                                <div>Portfolio Committee on Police • 15 November 2025</div>
+                            </div>
+                            <h3>Police Oversight and Accountability Session</h3>
+                            <p>The Portfolio Committee on Police is currently in session discussing police oversight mechanisms and accountability frameworks. Key topics include SAPS procurement processes, community policing initiatives, and responses to recent audit findings.</p>
+                            <p>Members are engaging with SAPS leadership on implementation of previous committee recommendations and budget utilization for the current financial year.</p>
+                            <a href="#" class="read-more">Watch Live Stream <i class="fas fa-arrow-right"></i></a>
+                        </div>
+                    </div>
+
+                    <div class="featured-article">
+                        <div class="article-content">
+                            <div class="article-meta">
+                                <div class="article-tag">UPCOMING</div>
+                                <div>Standing Committee on Finance • 16 November 2025 • 10:00 AM</div>
+                            </div>
+                            <h3>Budget Review and Economic Outlook</h3>
+                            <p>The Standing Committee on Finance will convene to review the mid-term budget performance and discuss the economic outlook for the remainder of the financial year. Treasury officials will present updated revenue projections and expenditure patterns.</p>
+                            <p>Committee members will interrogate departmental budget performances and assess alignment with national development priorities.</p>
+                            <a href="#" class="read-more">Add to Calendar <i class="fas fa-arrow-right"></i></a>
+                        </div>
+                    </div>
+
+                    <div class="featured-article">
+                        <div class="article-content">
+                            <div class="article-meta">
+                                <div class="article-tag">RECENT</div>
+                                <div>Joint Committee on Ethics • 14 November 2025</div>
+                            </div>
+                            <h3>Ethics Committee Deliberations on Member Conduct</h3>
+                            <p>The Joint Committee on Ethics concluded its deliberations on several cases involving member conduct. The committee reviewed complaints and determined appropriate actions in accordance with parliamentary ethics guidelines.</p>
+                            <p>Findings and recommendations have been forwarded to the relevant parliamentary structures for implementation and follow-up.</p>
+                            <a href="#" class="read-more">View Committee Report <i class="fas fa-arrow-right"></i></a>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="sidebar">
+                    <div class="sidebar-section">
+                        <h3>Today's Schedule</h3>
+                        <ul class="sidebar-list">
+                            <li>
+                                <a href="#">
+                                    <span>Portfolio Committee on Police</span>
+                                    <span class="date">09:00 - 12:00</span>
+                                </a>
+                            </li>
+                            <li>
+                                <a href="#">
+                                    <span>Select Committee on Education</span>
+                                    <span class="date">10:30 - 13:00</span>
+                                </a>
+                            </li>
+                            <li>
+                                <a href="#">
+                                    <span>Joint Standing Committee on Intelligence</span>
+                                    <span class="date">14:00 - 16:00</span>
+                                </a>
+                            </li>
+                            <li>
+                                <a href="#">
+                                    <span>Portfolio Committee on Health</span>
+                                    <span class="date">15:00 - 17:30</span>
+                                </a>
+                            </li>
+                        </ul>
+                    </div>
+
+                    <div class="sidebar-section">
+                        <h3>Committee Documents</h3>
+                        <ul class="sidebar-list">
+                            <li>
+                                <a href="#">
+                                    <span>Police Committee Agenda</span>
+                                    <span class="date">PDF • 156KB</span>
+                                </a>
+                            </li>
+                            <li>
+                                <a href="#">
+                                    <span>Finance Committee Presentation</span>
+                                    <span class="date">PDF • 2.3MB</span>
+                                </a>
+                            </li>
+                            <li>
+                                <a href="#">
+                                    <span>Ethics Committee Minutes</span>
+                                    <span class="date">PDF • 890KB</span>
+                                </a>
+                            </li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Transparency Page -->
+    <section id="transparency" class="page-section">
+        <div class="container">
+            <h1 class="section-title">Transparency Reports & Accountability</h1>
+            <div class="content-grid">
+                <div class="main-articles">
+                    <div class="featured-article">
+                        <div class="article-content">
+                            <div class="article-meta">
+                                <div class="article-tag">AUDIT REPORT</div>
+                                <div>Auditor-General • 14 November 2025</div>
+                            </div>
+                            <h3>Comprehensive Audit of Departmental Expenditure</h3>
+                            <p>The Auditor-General has released the comprehensive audit report covering all national departments for the 2024/2025 financial year. The report highlights areas of concern regarding irregular expenditure, compliance with procurement processes, and financial management controls.</p>
+                            <p>Key findings include R15.2 billion in irregular expenditure across 12 departments, with particular concerns raised about infrastructure projects and service delivery programs.</p>
+                            <a href="#" class="read-more">Download Full Report <i class="fas fa-arrow-right"></i></a>
+                        </div>
+                    </div>
+
+                    <div class="featured-article">
+                        <div class="article-content">
+                            <div class="article-meta">
+                                <div class="article-tag">PROCUREMENT</div>
+                                <div>SAPS Procurement Unit • 13 November 2025</div>
+                            </div>
+                            <h3>SAPS Procurement Transparency Portal Update</h3>
+                            <p>The South African Police Service has updated its procurement transparency portal with new data for the third quarter of 2025. The portal now includes detailed information on all contracts above R500,000, including supplier details, contract values, and delivery timelines.</p>
+                            <p>This initiative forms part of SAPS's commitment to transparency and accountability in its procurement processes, responding to previous audit recommendations.</p>
+                            <a href="#" class="read-more">Access Procurement Portal <i class="fas fa-arrow-right"></i></a>
+                        </div>
+                    </div>
+
+                    <div class="featured-article">
+                        <div class="article-content">
+                            <div class="article-meta">
+                                <div class="article-tag">PERFORMANCE</div>
+                                <div>Departmental Performance • 12 November 2025</div>
+                            </div>
+                            <h3>Quarterly Performance Reports Published</h3>
+                            <p>All national departments have published their quarterly performance reports for the period July-September 2025. The reports detail progress against predetermined objectives, budget utilization, and challenges encountered in service delivery.</p>
+                            <p>Parliamentary committees will use these reports for oversight and to hold departments accountable for their performance and expenditure.</p>
+                            <a href="#" class="read-more">View Performance Reports <i class="fas fa-arrow-right"></i></a>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="sidebar">
+                    <div class="sidebar-section">
+                        <h3>Recent Transparency Reports</h3>
+                        <ul class="sidebar-list">
+                            <li>
+                                <a href="#">
+                                    <span>Auditor-General Report 2025</span>
+                                    <span class="date">14 Nov 2025</span>
+                                </a>
+                            </li>
+                            <li>
+                                <a href="#">
+                                    <span>SAPS Procurement Data</span>
+                                    <span class="date">13 Nov 2025</span>
+                                </a>
+                            </li>
+                            <li>
+                                <a href="#">
+                                    <span>Departmental Performance Q3</span>
+                                    <span class="date">12 Nov 2025</span>
+                                </a>
+                            </li>
+                            <li>
+                                <a href="#">
+                                    <span>Executive Disclosure Register</span>
+                                    <span class="date">10 Nov 2025</span>
+                                </a>
+                            </li>
+                        </ul>
+                    </div>
+
+                    <div class="sidebar-section">
+                        <h3>Accountability Tools</h3>
+                        <ul class="sidebar-list">
+                            <li>
+                                <a href="#">
+                                    <span>Expenditure Tracking</span>
+                                    <span class="date">Interactive</span>
+                                </a>
+                            </li>
+                            <li>
+                                <a href="#">
+                                    <span>Contract Register</span>
+                                    <span class="date">Searchable</span>
+                                </a>
+                            </li>
+                            <li>
+                                <a href="#">
+                                    <span>Officer Performance</span>
+                                    <span class="date">Dashboard</span>
+                                </a>
+                            </li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Engagement Page -->
+    <section id="engagement" class="page-section">
+        <div class="container">
+            <h1 class="section-title">Public Engagement & Participation</h1>
+            <div class="content-grid">
+                <div class="main-articles">
+                    <div class="featured-article">
+                        <div class="article-content">
+                            <div class="article-meta">
+                                <div class="article-tag">PUBLIC HEARING</div>
+                                <div>Portfolio Committee on Police • 18 November 2025</div>
+                            </div>
+                            <h3>Public Hearing on Police Oversight Mechanisms</h3>
+                            <p>The Portfolio Committee on Police invites members of the public and interested organizations to make submissions on proposed amendments to police oversight legislation. The hearing will focus on strengthening accountability mechanisms and improving community-police relations.</p>
+                            <p>Interested parties can submit written comments or register to make oral presentations during the public hearing scheduled for 18 November 2025.</p>
+                            <a href="#" class="read-more">Register to Participate <i class="fas fa-arrow-right"></i></a>
+                        </div>
+                    </div>
+
+                    <div class="featured-article">
+                        <div class="article-content">
+                            <div class="article-meta">
+                                <div class="article-tag">CITIZEN FEEDBACK</div>
+                                <div>Public Participation Unit • 15 November 2025</div>
+                            </div>
+                            <h3>Quarterly Public Participation Report Published</h3>
+                            <p>The Public Participation Unit has released its quarterly report detailing citizen engagement with parliamentary processes. The report highlights increased digital participation through online platforms and social media channels.</p>
+                            <p>Key statistics show a 35% increase in electronic submissions compared to the previous quarter, with particular growth in youth participation through mobile applications.</p>
+                            <a href="#" class="read-more">View Participation Report <i class="fas fa-arrow-right"></i></a>
+                        </div>
+                    </div>
+
+                    <div class="featured-article">
+                        <div class="article-content">
+                            <div class="article-meta">
+                                <div class="article-tag">EDUCATION</div>
+                                <div>Parliamentary Education Office • 14 November 2025</div>
+                            </div>
+                            <h3>Parliamentary Democracy Education Program</h3>
+                            <p>The Parliamentary Education Office has launched a new democracy education program targeting schools and community organizations. The program aims to enhance public understanding of parliamentary processes and encourage active citizenship.</p>
+                            <p>Resources include educational materials, virtual tours of Parliament, and opportunities for schools to engage with committee proceedings.</p>
+                            <a href="#" class="read-more">Access Education Resources <i class="fas fa-arrow-right"></i></a>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="sidebar">
+                    <div class="sidebar-section">
+                        <h3>Upcoming Engagement Opportunities</h3>
+                        <ul class="sidebar-list">
+                            <li>
+                                <a href="#">
+                                    <span>Police Oversight Hearing</span>
+                                    <span class="date">18 Nov 2025</span>
+                                </a>
+                            </li>
+                            <li>
+                                <a href="#">
+                                    <span>Budget Public Comments</span>
+                                    <span class="date">22 Nov 2025</span>
+                                </a>
+                            </li>
+                            <li>
+                                <a href="#">
+                                    <span>Health Committee Input</span>
+                                    <span class="date">25 Nov 2025</span>
+                                </a>
+                            </li>
+                            <li>
+                                <a href="#">
+                                    <span>Education Policy Forum</span>
+                                    <span class="date">30 Nov 2025</span>
+                                </a>
+                            </li>
+                        </ul>
+                    </div>
+
+                    <div class="sidebar-section">
+                        <h3>Engagement Tools</h3>
+                        <ul class="sidebar-list">
+                            <li>
+                                <a href="#">
+                                    <span>Make a Submission</span>
+                                    <span class="date">Online Form</span>
+                                </a>
+                            </li>
+                            <li>
+                                <a href="#">
+                                    <span>Track Your Input</span>
+                                    <span class="date">Status Updates</span>
+                                </a>
+                            </li>
+                            <li>
+                                <a href="#">
+                                    <span>Committee Calendar</span>
+                                    <span class="date">Interactive</span>
+                                </a>
+                            </li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Archive Page -->
+    <section id="archive" class="page-section">
+        <div class="container">
+            <h1 class="section-title">Document Archive & Research</h1>
+            <div class="content-grid">
+                <div class="main-articles">
+                    <div class="featured-article">
+                        <div class="article-content">
+                            <div class="article-meta">
+                                <div class="article-tag">DIGITAL ARCHIVE</div>
+                                <div>Parliamentary Library • Updated Daily</div>
+                            </div>
+                            <h3>Comprehensive Parliamentary Document Archive</h3>
+                            <p>The Parliamentary Library maintains a comprehensive digital archive of all parliamentary documents, including bills, committee reports, hansard transcripts, and official publications. The archive spans from the first democratic parliament in 1994 to the present day.</p>
+                            <p>Recent enhancements include improved search functionality, optical character recognition for historical documents, and integration with other government archives for cross-referencing.</p>
+                            <a href="#" class="read-more">Access Digital Archive <i class="fas fa-arrow-right"></i></a>
+                        </div>
+                    </div>
+
+                    <div class="featured-article">
+                        <div class="article-content">
+                            <div class="article-meta">
+                                <div class="article-tag">RESEARCH</div>
+                                <div>Research Unit • 13 November 2025</div>
+                            </div>
+                            <h3>New Research Papers on Parliamentary Reform</h3>
+                            <p>The Parliamentary Research Unit has published a series of research papers examining various aspects of parliamentary reform and modernization. Topics include digital democracy, committee effectiveness, and public engagement mechanisms.</p>
+                            <p>The papers draw on comparative international practice and provide evidence-based recommendations for strengthening South Africa's parliamentary system.</p>
+                            <a href="#" class="read-more">Browse Research Papers <i class="fas fa-arrow-right"></i></a>
+                        </div>
+                    </div>
+
+                    <div class="featured-article">
+                        <div class="article-content">
+                            <div class="article-meta">
+                                <div class="article-tag">HISTORICAL</div>
+                                <div>Archives Division • 12 November 2025</div>
+                            </div>
+                            <h3>Historical Parliamentary Records Digitization Project</h3>
+                            <p>The Archives Division has completed the first phase of its historical records digitization project, making available parliamentary documents from the period 1910-1994. The collection includes debates, committee reports, and official publications from the pre-democratic era.</p>
+                            <p>This initiative preserves important historical documents and makes them accessible to researchers, students, and the general public.</p>
+                            <a href="#" class="read-more">Explore Historical Records <i class="fas fa-arrow-right"></i></a>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="sidebar">
+                    <div class="sidebar-section">
+                        <h3>Archive Categories</h3>
+                        <ul class="sidebar-list">
+                            <li>
+                                <a href="#">
+                                    <span>Bills & Legislation</span>
+                                    <span class="date">4,827 documents</span>
+                                </a>
+                            </li>
+                            <li>
+                                <a href="#">
+                                    <span>Committee Reports</span>
+                                    <span class="date">12,456 documents</span>
+                                </a>
+                            </li>
+                            <li>
+                                <a href="#">
+                                    <span>Hansard Transcripts</span>
+                                    <span class="date">8,942 documents</span>
+                                </a>
+                            </li>
+                            <li>
+                                <a href="#">
+                                    <span>Annual Reports</span>
+                                    <span class="date">3,215 documents</span>
+                                </a>
+                            </li>
+                        </ul>
+                    </div>
+
+                    <div class="sidebar-section">
+                        <h3>Research Resources</h3>
+                        <ul class="sidebar-list">
+                            <li>
+                                <a href="#">
+                                    <span>Research Papers</span>
+                                    <span class="date">856 documents</span>
+                                </a>
+                            </li>
+                            <li>
+                                <a href="#">
+                                    <span>Policy Briefs</span>
+                                    <span class="date">324 documents</span>
+                                </a>
+                            </li>
+                            <li>
+                                <a href="#">
+                                    <span>Statistical Data</span>
+                                    <span class="date">Datasets</span>
+                                </a>
+                            </li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- About Page -->
+    <section id="about" class="page-section">
+        <div class="container legal-content">
+            <h1>About SA Parliament Insights</h1>
+            
+            <h2>Our Mission</h2>
+            <p>SA Parliament Insights is an independent platform dedicated to promoting transparency, accountability, and public engagement in South African parliamentary processes.</p>
+            
+            <h2>What We Do</h2>
+            <ul>
+                <li>Provide real-time coverage of parliamentary sessions and committee meetings</li>
+                <li>Publish verified transcripts and official documents</li>
+                <li>Analyze and report on government accountability matters</li>
+                <li>Facilitate public participation in legislative processes</li>
+                <li>Monitor implementation of parliamentary resolutions</li>
+            </ul>
+            
+            <h2>Our Team</h2>
+            <p>We are a team of experienced journalists, researchers, and transparency advocates committed to strengthening South Africa's democracy through informed citizen engagement.</p>
+            
+            <h2>Contact Information</h2>
+            <p>Email: info@saparliament.co.za<br>
+            Phone: +27 12 345 6789<br>
+            Address: Parliament Street, Cape Town, South Africa</p>
+        </div>
+    </section>
+
+    <!-- Privacy Policy Page -->
+    <section id="privacy" class="page-section">
+        <div class="container legal-content">
+            <h1>Privacy Policy</h1>
+            
+            <p>Last updated: November 2025</p>
+            
+            <h2>Information We Collect</h2>
+            <p>We collect information you provide directly to us, such as when you create an account, subscribe to our newsletter, or contact us for support.</p>
+            
+            <h2>How We Use Your Information</h2>
+            <p>We use the information we collect to:</p>
+            <ul>
+                <li>Provide, maintain, and improve our services</li>
+                <li>Send you technical notices and support messages</li>
+                <li>Respond to your comments and questions</li>
+                <li>Communicate with you about products and services</li>
+            </ul>
+            
+            <h2>Cookies and Tracking</h2>
+            <p>We use cookies and similar tracking technologies to track activity on our website and hold certain information.</p>
+            
+            <h2>Third-Party Services</h2>
+            <p>We may use third-party service providers to monitor and analyze the use of our website.</p>
+            
+            <h2>Contact Us</h2>
+            <p>If you have any questions about this Privacy Policy, please contact us at info@saparliament.co.za</p>
+        </div>
+    </section>
+
+    <!-- Terms Page -->
+    <section id="terms" class="page-section">
+        <div class="container legal-content">
+            <h1>Terms and Conditions</h1>
+            
+            <p>Last updated: November 2025</p>
+            
+            <h2>Introduction</h2>
+            <p>These Terms and Conditions govern your use of SA Parliament Insights website and services.</p>
+            
+            <h2>Intellectual Property</h2>
+            <p>The content on this website is protected by copyright and other intellectual property laws.</p>
+            
+            <h2>User Responsibilities</h2>
+            <p>Users are responsible for maintaining the confidentiality of their account information.</p>
+            
+            <h2>Limitation of Liability</h2>
+            <p>SA Parliament Insights shall not be liable for any indirect, incidental, special, consequential or punitive damages.</p>
+            
+            <h2>Governing Law</h2>
+            <p>These Terms shall be governed by the laws of South Africa.</p>
+            
+            <h2>Contact Information</h2>
+            <p>For any questions about these Terms, please contact us at info@saparliament.co.za</p>
+        </div>
+    </section>
+
+    <!-- Admin View Section -->
+    <section id="admin" class="page-section">
+        <div class="container legal-content">
+            <h1>Admin Panel - Notification Subscribers</h1>
+            
+            <div class="notification-list" id="subscriberList">
+                <h3>Learnership Notification Subscribers</h3>
+                <div id="subscribersContainer">
+                    <!-- Subscribers will be displayed here -->
+                </div>
+                
+                <h3>Newsletter Subscribers</h3>
+                <div id="newsletterSubscribersContainer">
+                    <!-- Newsletter subscribers will be displayed here -->
+                </div>
+            </div>
+            
+            <div style="margin-top: 30px;">
+                <button class="btn btn-primary" onclick="exportSubscribers()">Export Subscribers List</button>
+                <button class="btn btn-outline" onclick="showPage('home')" style="margin-left: 10px;">Back to Home</button>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer>
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-section">
+                    <h3>SA Parliament Insights</h3>
+                    <p>Your trusted source for parliamentary transparency, verified proceedings, and government accountability.</p>
+                    <div class="social-links">
+                        <a href="#"><i class="fab fa-twitter"></i></a>
+                        <a href="#"><i class="fab fa-facebook-f"></i></a>
+                        <a href="#"><i class="fab fa-linkedin-in"></i></a>
+                        <a href="#"><i class="fab fa-youtube"></i></a>
+                    </div>
+                </div>
+                <div class="footer-section">
+                    <h3>Quick Links</h3>
+                    <ul class="footer-links">
+                        <li><a href="#" onclick="showPage('home')">Home</a></li>
+                        <li><a href="#" onclick="showPage('sessions')">Live Sessions</a></li>
+                        <li><a href="#" onclick="showPage('archive')">Document Archive</a></li>
+                        <li><a href="#">Committee Work</a></li>
+                        <li><a href="#" onclick="showPage('transparency')">Transparency Reports</a></li>
+                    </ul>
+                </div>
+                <div class="footer-section">
+                    <h3>Resources</h3>
+                    <ul class="footer-links">
+                        <li><a href="#">Search Proceedings</a></li>
+                        <li><a href="#">Member Directory</a></li>
+                        <li><a href="#">Committee Schedule</a></li>
+                        <li><a href="#">Annual Reports</a></li>
+                        <li><a href="#" onclick="showPage('engagement')">Public Submissions</a></li>
+                    </ul>
+                </div>
+                <div class="footer-section">
+                    <h3>Contact & Legal</h3>
+                    <ul class="footer-links">
+                        <li><a href="mailto:info@saparliament.co.za">info@saparliament.co.za</a></li>
+                        <li><a href="#" onclick="showPage('terms')">Terms & Conditions</a></li>
+                        <li><a href="#" onclick="showPage('privacy')">Privacy Policy</a></li>
+                        <li><a href="#">Access to Information</a></li>
+                        <li><a href="#" onclick="showPage('about')">About Us</a></li>
+                    </ul>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2025 SA Parliament Insights. All rights reserved. Promoting democracy through transparency.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script>
+        // Store for subscribers
+        let learnershipSubscribers = JSON.parse(localStorage.getItem('learnershipSubscribers')) || [];
+        let newsletterSubscribers = JSON.parse(localStorage.getItem('newsletterSubscribers')) || [];
+        
+        // Page Navigation Function
+        function showPage(pageId) {
+            // Hide all pages
+            document.querySelectorAll('.page-section').forEach(section => {
+                section.classList.remove('active');
+            });
+            
+            // Show selected page
+            document.getElementById(pageId).classList.add('active');
+            
+            // Update active navigation link
+            document.querySelectorAll('nav a').forEach(link => {
+                link.classList.remove('active');
+            });
+            
+            // Update admin panel if needed
+            if (pageId === 'admin') {
+                displaySubscribers();
+            }
+            
+            // Scroll to top
+            window.scrollTo(0, 0);
+        }
+
+        // Tab functionality for opportunities section
+        document.addEventListener('DOMContentLoaded', function() {
+            const tabs = document.querySelectorAll('.tab');
+            const tabContents = document.querySelectorAll('.tab-content');
+            
+            tabs.forEach(tab => {
+                tab.addEventListener('click', () => {
+                    // Remove active class from all tabs and contents
+                    tabs.forEach(t => t.classList.remove('active'));
+                    tabContents.forEach(c => c.classList.remove('active'));
+                    
+                    // Add active class to clicked tab
+                    tab.classList.add('active');
+                    
+                    // Show corresponding content
+                    const tabId = tab.getAttribute('data-tab');
+                    document.getElementById(tabId).classList.add('active');
+                });
+            });
+            
+            // Learnership notification form submission
+            const notificationForm = document.getElementById('notificationForm');
+            notificationForm.addEventListener('submit', function(e) {
+                e.preventDefault();
+                const name = document.getElementById('userName').value;
+                const email = document.getElementById('userEmail').value;
+                
+                // Add to subscribers
+                const subscriber = {
+                    name: name,
+                    email: email,
+                    timestamp: new Date().toISOString(),
+                    type: 'learnership'
+                };
+                
+                learnershipSubscribers.push(subscriber);
+                localStorage.setItem('learnershipSubscribers', JSON.stringify(learnershipSubscribers));
+                
+                alert(`Thank you ${name}! We'll notify you at ${email} when new learnership opportunities become available.`);
+                this.reset();
+                
+                // Send notification to admin email (in a real implementation)
+                sendAdminNotification('New Learnership Subscriber', `${name} (${email}) has subscribed to learnership notifications.`);
+            });
+            
+            // Newsletter form submission
+            const newsletterForm = document.getElementById('newsletterForm');
+            newsletterForm.addEventListener('submit', function(e) {
+                e.preventDefault();
+                const email = document.getElementById('newsletterEmail').value;
+                
+                // Add to newsletter subscribers
+                const subscriber = {
+                    email: email,
+                    timestamp: new Date().toISOString(),
+                    type: 'newsletter'
+                };
+                
+                newsletterSubscribers.push(subscriber);
+                localStorage.setItem('newsletterSubscribers', JSON.stringify(newsletterSubscribers));
+                
+                alert(`Thank you for subscribing with ${email}. You will receive our parliamentary updates shortly.`);
+                this.reset();
+                
+                // Send notification to admin email (in a real implementation)
+                sendAdminNotification('New Newsletter Subscriber', `${email} has subscribed to the newsletter.`);
+            });
+            
+            // Cookie Consent
+            document.getElementById('acceptCookies').addEventListener('click', function() {
+                document.getElementById('cookieConsent').style.display = 'none';
+                // Set a cookie to remember the user's choice
+                document.cookie = "cookieConsent=true; max-age=2592000; path=/"; // 30 days
+            });
+            
+            // Check if user has already accepted cookies
+            if (document.cookie.indexOf('cookieConsent=true') !== -1) {
+                document.getElementById('cookieConsent').style.display = 'none';
+            }
+            
+            // Admin panel functionality
+            const adminPanel = document.getElementById('adminPanel');
+            const adminPassword = 'saparliament2025'; // Simple password for demo
+            
+            // Show admin panel on triple click (for demo purposes)
+            let clickCount = 0;
+            let lastClickTime = 0;
+            
+            document.addEventListener('click', function(e) {
+                const currentTime = new Date().getTime();
+                
+                if (currentTime - lastClickTime > 1000) {
+                    clickCount = 0;
+                }
+                
+                clickCount++;
+                lastClickTime = currentTime;
+                
+                if (clickCount === 3) {
+                    const password = prompt('Enter admin password:');
+                    if (password === adminPassword) {
+                        adminPanel.classList.add('show');
+                        adminPanel.addEventListener('click', function() {
+                            showPage('admin');
+                        });
+                    }
+                    clickCount = 0;
+                }
+            });
+        });
+        
+        // Display subscribers in admin panel
+        function displaySubscribers() {
+            const subscribersContainer = document.getElementById('subscribersContainer');
+            const newsletterContainer = document.getElementById('newsletterSubscribersContainer');
+            
+            // Display learnership subscribers
+            subscribersContainer.innerHTML = '';
+            if (learnershipSubscribers.length === 0) {
+                subscribersContainer.innerHTML = '<p>No learnership subscribers yet.</p>';
+            } else {
+                learnershipSubscribers.forEach((sub, index) => {
+                    const date = new Date(sub.timestamp).toLocaleDateString();
+                    subscribersContainer.innerHTML += `
+                        <div class="notification-item">
+                            <div class="notification-info">
+                                <h4>${sub.name}</h4>
+                                <p>${sub.email}</p>
+                            </div>
+                            <div class="notification-time">${date}</div>
+                        </div>
+                    `;
+                });
+            }
+            
+            // Display newsletter subscribers
+            newsletterContainer.innerHTML = '';
+            if (newsletterSubscribers.length === 0) {
+                newsletterContainer.innerHTML = '<p>No newsletter subscribers yet.</p>';
+            } else {
+                newsletterSubscribers.forEach((sub, index) => {
+                    const date = new Date(sub.timestamp).toLocaleDateString();
+                    newsletterContainer.innerHTML += `
+                        <div class="notification-item">
+                            <div class="notification-info">
+                                <h4>Newsletter Subscriber</h4>
+                                <p>${sub.email}</p>
+                            </div>
+                            <div class="notification-time">${date}</div>
+                        </div>
+                    `;
+                });
+            }
+        }
+        
+        // Export subscribers function
+        function exportSubscribers() {
+            const allSubscribers = [
+                ...learnershipSubscribers.map(s => ({...s, list: 'Learnership'})),
+                ...newsletterSubscribers.map(s => ({...s, list: 'Newsletter'}))
+            ];
+            
+            const csvContent = "data:text/csv;charset=utf-8," 
+                + "List,Name,Email,Date\n"
+                + allSubscribers.map(sub => 
+                    `${sub.list},${sub.name || 'N/A'},${sub.email},${new Date(sub.timestamp).toLocaleDateString()}`
+                ).join("\n");
+            
+            const encodedUri = encodeURI(csvContent);
+            const link = document.createElement("a");
+            link.setAttribute("href", encodedUri);
+            link.setAttribute("download", "saparliament_subscribers.csv");
+            document.body.appendChild(link);
+            link.click();
+            document.body.removeChild(link);
+        }
+        
+        // Simulate sending notification to admin (in real implementation, this would connect to a backend)
+        function sendAdminNotification(subject, message) {
+            console.log(`ADMIN NOTIFICATION: ${subject} - ${message}`);
+            // In a real implementation, this would send an email to info@saparliament.co.za
+            // For example: 
+            // fetch('/api/send-email', {
+            //   method: 'POST',
+            //   headers: {'Content-Type': 'application/json'},
+            //   body: JSON.stringify({
+            //     to: 'info@saparliament.co.za',
+            //     subject: subject,
+            //     message: message
+            // });
+        }
+    </script>
+</body>
+</html>
